@@ -1,0 +1,61 @@
+# 📊 Data Analytics Portfolio – Love Amreliya
+
+Welcome to my Data Analytics Portfolio!
+
+I'm an aspiring Data Analyst interested in transforming raw data into meaningful insights and supporting data-driven business decisions.
+
+## 🛠️ Technical Skills
+
+- Google Sheets
+- Microsoft Excel
+- SQL
+- Google BigQuery
+- Tableau
+- Python (Currently Learning)
+
+## 📁 Projects
+
+### 1. Bellabeat Fitness Analysis
+
+**Google Data Analytics Professional Certificate – Capstone Project**
+
+An exploratory data analysis project using Fitbit fitness tracker data to identify user activity patterns and develop business recommendations.
+
+**Dataset Overview:**
+- 940 daily activity records
+- 33 participants
+- 31 days of activity data
+
+**Tools Used:**
+- Google Sheets – Data cleaning
+- Google BigQuery – SQL analysis
+- Tableau Public – Data visualization
+
+**Key Findings:**
+- Average daily steps: 7,638
+- Average daily calories: 2,304 kcal
+- Average sedentary time: 991 minutes
+- 32.23% of recorded days had fewer than 5,000 steps.
+
+**Interactive Dashboard:**
+
+[View Tableau Dashboard](https://public.tableau.com/views/Bellabeat_Fitness_Analysis_17981869437330/BellabeatFitnessAnalysisDashboard)
+
+**Project Files:** Available in the Bellabeat Fitness Analysis folder.
+
+## 🎯 Currently Learning
+
+- Advanced SQL
+- Python for Data Analysis
+- Data Visualization
+- Business Analytics
+
+## 📫 Connect With Me
+
+GitHub: [loveamreliya](https://github.com/loveamreliya)
+
+I'm open to entry-level data analytics opportunities, internships and freelance projects.
+
+---
+
+*Thank you for visiting my portfolio!*
